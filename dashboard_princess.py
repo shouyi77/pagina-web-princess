@@ -164,6 +164,19 @@ st.markdown("""
     div[data-baseweb="select"] svg {
         fill: #ffffff !important;
     }
+
+    div[data-baseweb="select"] > div {
+        background-color: #ffffff !important;
+        border: 1px solid #12303a !important;
+    }
+    div[data-baseweb="select"] *,
+    div[data-baseweb="select"] input {
+        color: #12303a !important;
+        -webkit-text-fill-color: #12303a !important;
+    }
+    div[data-baseweb="select"] svg {
+        fill: #12303a !important;
+    }
     
     </style>
 """, unsafe_allow_html=True)
