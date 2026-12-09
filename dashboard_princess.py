@@ -150,6 +150,21 @@ st.markdown("""
         background-color: #e0a435 !important;
         transform: translateY(-1px);
     }
+
+    /* Selectbox cerrado: fondo oscuro con texto blanco */
+    div[data-baseweb="select"] > div {
+        background-color: #12303a !important;
+        border-color: #f2b84b !important;
+    }
+    div[data-baseweb="select"] *,
+    div[data-baseweb="select"] input {
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
+    }
+    div[data-baseweb="select"] svg {
+        fill: #ffffff !important;
+    }
+    
     </style>
 """, unsafe_allow_html=True)
 
